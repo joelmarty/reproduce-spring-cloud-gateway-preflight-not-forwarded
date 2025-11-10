@@ -1,0 +1,7 @@
+services:
+  echo:
+    image: jmalloc/echo-server:v0.3.7
+    ports:
+      - "10000:10000"
+    environment:
+      PORT: 10000

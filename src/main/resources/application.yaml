@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: reproduce-preflight-notforwarded
+  cloud:
+    gateway:
+      server:
+        webflux:
+          httpclient:
+            wiretap: true
+          routes:
+            - id: sample-route
+              uri: http://localhost:10000/
+              predicates:
+                - name: Host
+                  args:
+                    patterns:
+                      - hostname.example.com
+                - name: Path
+                  args:
+                    patterns:
+                      - "/**"

@@ -1,0 +1,10 @@
+### Test Simple Request
+GET http://localhost:8080/foo
+Host: hostname.example.com
+
+### Test Preflight Request
+OPTIONS http://localhost:8080/foo
+Host: hostname.example.com
+Access-Control-Request-Method: GET
+#Access-Control-Request-Headers: Authorization
+Origin: hostname.example.com
